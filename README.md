@@ -7,7 +7,7 @@ Este repositorio prepara una instalación portable de **ES-DE**, **DOSBox Stagin
 1. Descarga o clona este repositorio en una carpeta local de Windows.
 2. Ejecuta `setup.bat`. El setup puede tardar mientras descarga ES-DE, DOSBox y los juegos configurados.
 3. Cuando termine sin errores, ejecuta `run.bat` para abrir ES-DE.
-4. En ES-DE, selecciona un juego y pulsa Intro. Los lanzadores incluidos ejecutan DOSBox a pantalla completa. Extreme Pinball estira la imagen para ocupar también los lados de una pantalla panorámica; esto puede deformar un poco sus proporciones.
+4. En ES-DE, selecciona un juego y pulsa Intro. Los lanzadores incluidos ejecutan DOSBox a pantalla completa. Break Machine usa un perfil propio de 6000 ciclos de CPU; Extreme Pinball estira la imagen para ocupar también los lados de una pantalla panorámica, lo que puede deformar un poco sus proporciones.
 
 Para volver a configurar, vuelve a ejecutar `setup.bat`. Los ZIP válidos de `.setup-cache` se reutilizan. Para borrar la caché y la instalación descargada o extraída y empezar de cero, ejecuta `clean.bat`; conserva los scripts, la documentación, `extra_games.csv` y `metadata_sources.csv`.
 

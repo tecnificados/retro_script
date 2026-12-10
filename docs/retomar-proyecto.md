@@ -14,6 +14,7 @@ Lee primero `README.md`, `docs/estado-del-proyecto.md` y `docs/flujo-setup.md`. 
 - Tet42 está en el CSV con la URL de Archive.org, la secuencia `SETUP.EXE,TET.EXE` y año 1989. La copia de trabajo actual contiene el ZIP, ambos ejecutables y el lanzador generado con los dos comandos en ese orden; falta confirmar el juego en ejecución.
 - Beneath a Steel Sky está en el catálogo fijo de ScummVM con el ZIP freeware oficial `bass-cd-1.2.zip`. El setup usa sus archivos de datos directamente y ES-DE lo inicia con subtítulos en castellano y voces en inglés.
 - Extreme Pinball usa `Games\ExtremePinball\dosbox-video.conf` para estirar la imagen a la pantalla; esto puede deformar las proporciones.
+- Break Machine usa `Games\BreakMachine\dosbox-performance.conf` con `cpu_cycles = 6000`, cargado solo por su lanzador.
 - Break Machine usa el ZIP de Internet Archive y la caché `break-machine-freeware-v14-archive-org.zip`.
 - `clean.bat` conserva scripts, documentación, licencia y CSV; borra la instalación y caché tras pedir confirmación.
 - El usuario realiza los commits. No hacer commits ni push.

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última revisión: 18 de noviembre de 2026.
+Última revisión: 5 de diciembre de 2026.
 
 ## Objetivo
 
@@ -27,7 +27,7 @@ Preparar desde Windows una colección portable de juegos DOS y aventuras ScummVM
 | Lure of the Temptress | Freeware, edición española | 1992 | [ScummVM](https://downloads.scummvm.org/frs/extras/Lure%20of%20the%20Temptress/lure-es-1.1.zip) |
 | Maniac Mansion Deluxe | Freeware, remake fan-made compatible con ScummVM mediante AGS; se fuerza la traducción española incluida | 2004 | [Internet Archive](https://archive.org/download/mmd_20240815/MMD.zip) |
 
-Los lanzadores DOS se generan con DOSBox a pantalla completa. Extreme Pinball usa un perfil de estiramiento que llena la pantalla panorámica, con posible deformación de proporciones. One Must Fall 2097 ejecuta su instalador DOS una sola vez y espera la ruta predeterminada `C:\OMF`. Cada juego ScummVM tiene una carpeta propia bajo `ROMs\scummvm`, con sus datos y descriptor juntos; la carpeta enlaza al descriptor para lanzarlo directamente desde la lista del sistema. Dráscula incluye las pistas del complemento musical oficial MP3 dentro de `audio`, junto con su base y su complemento de idiomas. Lure y los datos de Maniac Mansion Deluxe se han detectado con ScummVM.
+Los lanzadores DOS se generan con DOSBox a pantalla completa. Break Machine carga un perfil propio de 6000 ciclos de CPU en `Games\BreakMachine\dosbox-performance.conf`; el usuario observó que aumentar ciclos con Ctrl+F12 mejora el rendimiento. Extreme Pinball usa un perfil de estiramiento que llena la pantalla panorámica, con posible deformación de proporciones. One Must Fall 2097 ejecuta su instalador DOS una sola vez y espera la ruta predeterminada `C:\OMF`. Cada juego ScummVM tiene una carpeta propia bajo `ROMs\scummvm`, con sus datos y descriptor juntos; la carpeta enlaza al descriptor para lanzarlo directamente desde la lista del sistema. Dráscula incluye las pistas del complemento musical oficial MP3 dentro de `audio`, junto con su base y su complemento de idiomas. Lure y los datos de Maniac Mansion Deluxe se han detectado con ScummVM.
 
 Los portales enlazados son las fuentes de descarga configuradas actualmente. Las categorías identifican la edición incluida y no sustituyen los términos de los titulares. Si un titular o representante comunica una irregularidad, se retirará cuanto antes del proyecto y de las descargas el material afectado.
 

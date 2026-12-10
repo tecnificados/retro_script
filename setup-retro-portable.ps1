@@ -415,6 +415,11 @@ try {
     Set-Content -LiteralPath $scummvmIniPath -Value $scummvmIniLines -Encoding UTF8
     $gameDir = Join-Path $Root 'Games\BreakMachine'
     $null = Expand-OptionalGame $gameZip $gameDir '.ready-freeware-v14' 'Break Machine'
+    if (Test-Path -LiteralPath $gameDir -PathType Container) {
+        $breakMachineConfig = Join-Path $gameDir 'dosbox-performance.conf'
+        @('[cpu]', 'cpu_cycles = 6000') | Set-Content -LiteralPath $breakMachineConfig -Encoding ASCII
+        Write-Log 'Perfil de Break Machine configurado a 6000 ciclos de CPU.'
+    }
     $pinballDir = Join-Path $Root 'Games\ExtremePinball'
     if (Expand-OptionalGame $pinballZip $pinballDir '.ready-demo-v1' 'Extreme Pinball') {
         $pinballVideoConfig = Join-Path $pinballDir 'dosbox-video.conf'
@@ -640,7 +645,7 @@ try {
         'echo DOSBox: "%DOSBOX%" >> "%LOG%"',
         'echo Game folder: "%GAMEDIR%" >> "%LOG%"',
         'pushd "%GAMEDIR%"',
-        ('"%DOSBOX%" -noconsole --fullscreen -exit -c "mount c ." -c "c:" -c "{0}" >> "%LOG%" 2>&1' -f $gameProgram.Name),
+        ('"%DOSBOX%" -noconsole --conf "%GAMEDIR%\dosbox-performance.conf" --fullscreen -exit -c "mount c ." -c "c:" -c "{0}" >> "%LOG%" 2>&1' -f $gameProgram.Name),
         'set "DOSBOX_EXIT=%ERRORLEVEL%"',
         'popd',
         'echo DOSBox exit code: %DOSBOX_EXIT% >> "%LOG%"',
